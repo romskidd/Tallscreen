@@ -1,0 +1,76 @@
+name: Bug report
+description: Something does not work, or does not look right.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. The four fields below solve most reports
+        on their own, so please do not skip them.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you saw, and what you expected instead.
+      placeholder: The chat stays beside the video when I turn the layout on.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to reproduce it
+      placeholder: |
+        1. Open a live channel
+        2. Click the button at the top right of the chat
+        3. ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options: [Chrome, Edge, Brave, Opera, Firefox, Other Chromium browser]
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Tallscreen version
+      description: Shown at the bottom of the settings page, and in your browser's extensions list.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: site
+    attributes:
+      label: Site
+      options: [Twitch, YouTube, Kick]
+    validations:
+      required: true
+
+  - type: dropdown
+    id: seventv
+    attributes:
+      label: Do you use 7TV, BetterTTV or FrankerFaceZ?
+      description: These rewrite the chat, which changes what Tallscreen sees. It matters more than it sounds.
+      options: ["No", "7TV", "BetterTTV", "FrankerFaceZ", "Several of them"]
+    validations:
+      required: true
+
+  - type: input
+    id: window
+    attributes:
+      label: Window size, if you know it
+      description: Tallscreen depends on the window shape, so this often explains everything.
+      placeholder: "1080 x 1920, vertical monitor"
+
+  - type: textarea
+    id: shot
+    attributes:
+      label: Screenshot
+      description: Drag an image here. For a layout problem, one image is worth ten paragraphs.
