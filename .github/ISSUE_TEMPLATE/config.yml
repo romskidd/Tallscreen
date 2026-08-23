@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question about privacy or your data
+    url: https://github.com/romskidd/Tallscreen/blob/main/PRIVACY.md
+    about: What Tallscreen stores and what leaves your browser, in full.
