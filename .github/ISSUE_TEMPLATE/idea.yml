@@ -1,0 +1,26 @@
+name: Idea or feature request
+description: Something Tallscreen could do, or do better.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like
+      description: Describe the result you want, not the way to build it. It leaves more room to find a good solution.
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: What problem does it solve for you
+      description: The concrete situation where you miss it. This is what decides whether an idea gets built.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: site
+    attributes:
+      label: Which site does it concern
+      multiple: true
+      options: [Twitch, YouTube, Kick, All of them, None in particular]
