@@ -1,6 +1,6 @@
-# Tallscreen — Privacy Policy
+# Tallscreen: Privacy Policy
 
-Last updated: 20 August 2026.
+Last updated: 19 October 2026.
 
 Tallscreen is a browser extension that moves the live chat under the video on
 Twitch, YouTube and Kick, for tall and vertical screens.
@@ -18,6 +18,8 @@ your browser, so that nothing has to be taken on trust.
 | Whether you have already seen the welcome window, and whether you answered the review prompt | Same | So you are not shown them twice |
 | A cached copy of your Pro status (paid yes/no, trial start date) | Your browser's **local storage** | So the extension does not have to ask the network on every page |
 | The date you installed the extension | Your browser's local storage | To decide when the review prompt may appear, two weeks later |
+| Twitch channels checked for a vertical stream: the channel name, yes or no, and the date. At most 200, each forgotten after a week | Your browser's local storage | To show the vertical stream button only on channels that have one, without asking Twitch again on every visit |
+| Twitch channels already switched to their vertical stream automatically in the current tab | The tab's own session storage, erased when the tab is closed | So that going back to the desktop site is never undone by a new automatic switch |
 
 All of this lives inside your browser. Tallscreen never uploads it anywhere.
 If you use your browser's account sync, your settings travel through your
@@ -28,7 +30,9 @@ Deleting the extension deletes all of it.
 
 ## What leaves your browser
 
-One thing, and only for payment.
+Two things.
+
+### 1. The licence check, for payment
 
 The Pro version is handled by **ExtensionPay** (extensionpay.com), which in
 turn uses Stripe for payment. To know whether your copy is licensed,
@@ -43,6 +47,20 @@ which never sees them.
 If you never buy the Pro version and never start the free trial, this exchange
 still happens in order to answer "is this copy licensed?", and it carries
 nothing but that anonymous key.
+
+### 2. Vertical stream detection, on Twitch only
+
+Some Twitch channels offer a second, vertical (9:16) stream. When you open a
+Twitch channel page, Tallscreen asks **Twitch's own servers** whether that
+channel currently has one, using the same public, anonymous requests that
+Twitch's video player makes: a playback token from `gql.twitch.tv`, then the
+list of available video formats from `usher.ttvnw.net`.
+
+These requests carry the **name of the channel you opened** and nothing about
+you: no account, no Twitch cookies (they are sent without credentials), no
+identifier. They go to Twitch, the site you are already on, and never to
+Tallscreen, which has no server. The answer (yes or no) is kept in your
+browser as described above.
 
 ## What the extension reads on the pages you visit
 
@@ -60,11 +78,11 @@ type, and does not record what you watch.
 
 ## Permissions, and why each one exists
 
-- **storage** — to remember your settings. Nothing else.
-- **activeTab** — so the popup can ask the page you are looking at which site
+- **storage**: to remember your settings. Nothing else.
+- **activeTab**: so the popup can ask the page you are looking at which site
   it is and whether the layout is currently active. It grants nothing beyond
   the tab you are on, and only while you use the extension.
-- **Access to twitch.tv, youtube.com and kick.com** — to place the chat under
+- **Access to twitch.tv, youtube.com and kick.com**: to place the chat under
   the video. This is the whole purpose of the extension.
 
 Tallscreen asks for no other permission. It has no access to your history,
