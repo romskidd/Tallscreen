@@ -41,8 +41,10 @@ extension version, the site, and whether you use 7TV.
 
 ## Privacy
 
-No analytics, no tracking, no ads. Your settings stay in your browser, and the
-only network exchange is the licence check for the Pro version.
+No analytics, no tracking, no ads. Your settings stay in your browser. On the
+free plan the only network exchange is, on Twitch, a question to Twitch about
+whether the channel you opened has a vertical stream. The Pro license server
+is contacted only once you start the trial, buy or sign in.
 
 Full policy: [PRIVACY.md](PRIVACY.md)
 
