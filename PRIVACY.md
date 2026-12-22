@@ -161,7 +161,7 @@ extension's release notes.
 
 ## Contact
 
-Questions, or a request about your data: **romskidd@gmail.com**
+Questions, or a request about your data: **tallscreen@romskidd.cc**
 
 Bug reports and feature requests are best filed as issues on the project's
 GitHub repository, where they stay visible and get answered in public.
