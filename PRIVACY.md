@@ -1,6 +1,6 @@
 # Tallscreen: Privacy Policy
 
-Last updated: 19 December 2026.
+Last updated: 22 December 2026.
 
 Tallscreen is a browser extension that moves the live chat under the video on
 Twitch, YouTube and Kick, for tall and vertical screens.
@@ -17,11 +17,12 @@ leaves your browser, so that nothing has to be taken on trust.
 | What | Where | Why |
 | --- | --- | --- |
 | Your settings (layout, chat position, site bars, chat modules, language, theme) | Your browser's own **sync storage** | So the extension behaves the way you set it, on every machine where you are signed in to your browser |
-| Whether you have already seen the welcome window, and whether you answered the review prompt | Same | So you are not shown them twice |
+| Whether you have already seen the guided tour, and whether you answered the review prompt | Same | So you are not shown them twice |
 | Your Pro status (paid yes/no, trial start date) and, once you have started the trial, bought Pro or signed in, a random identifier for this browser | Your browser's **local storage** | So the extension knows whether Pro is on without asking the network on every page. The identifier is what the license server knows this browser by |
 | Whether the free trial was already used | Your browser's sync storage | So the trial is offered once |
 | The date you installed the extension | Your browser's local storage | To decide when the review prompt may appear, two weeks later |
 | Twitch channels checked for a vertical stream: the channel name, yes or no, and the date. At most 200, each forgotten after a week | Your browser's local storage | To show the vertical stream button only on channels that have one, without asking Twitch again on every visit |
+| Channels you gave their own settings: the channel name, the web address of its picture and those settings. Only the ones you turn this on for | Your browser's local storage | So those channels keep the layout you chose for them. The picture itself is loaded from the site it belongs to (Twitch, YouTube or Kick) when the popup or the settings page shows it. Remove them any time from the settings page |
 | Twitch channels already switched to their vertical stream automatically in the current tab | The tab's own session storage, erased when the tab is closed | So that going back to the desktop site is never undone by a new automatic switch |
 
 All of this lives inside your browser. Your settings are never uploaded
@@ -35,7 +36,7 @@ server keeps, if you used Pro, is described below.
 
 ## What leaves your browser
 
-Two things, and the first one only if you use Pro.
+Three things, and the first one only if you use Pro.
 
 ### 1. The license server, for Pro
 
@@ -113,13 +114,21 @@ identifier. They go to Twitch, the site you are already on, and never to
 me. The answer (yes or no) is kept in your
 browser as described above.
 
+### 3. The picture of a channel
+
+The popup and the settings page show the picture of the channel you are on,
+and of the channels you gave their own settings. Your browser loads that
+picture from the image servers of the site it belongs to (Twitch, YouTube or
+Kick), as the site's own page already does. Nothing goes to me.
+
 ## What the extension reads on the pages you visit
 
 Tallscreen runs on `twitch.tv`, `youtube.com` and `kick.com` only. It is
 declared for those three sites and cannot run anywhere else.
 
 On those pages it reads the **structure** of the page: the size of the video
-player, the position of the chat column, and, when the Smart mode for pinned
+player, the position of the chat column, the name and picture of the channel,
+the viewer count if you asked to keep it in sight, and, when the Smart mode for pinned
 messages is turned on, the content of the banners at the top of the chat, in
 order to tell a poll from a pinned message from a sponsored promotion.
 
