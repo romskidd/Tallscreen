@@ -17,18 +17,21 @@ and moves the chat below it, so both are actually readable.
 - Hide the site's sidebar and top bar to reclaim the space
 - Tidy the top of the chat: the "Stream chat" row, the leaderboard banner,
   pinned messages, and the promo banner Twitch places above the chat
-- Turn it on and off per site, from the chat itself or with `Ctrl+Shift+V`
+- On Twitch, switch to the channel's vertical stream when it has one, by hand
+  or automatically
+- Turn it on and off per site, from the video player on Twitch, from the chat on
+  YouTube and Kick, or with `Ctrl+Shift+V`
 - English, French, German, Spanish and Portuguese
 
 **Pro** adds automatic switching on tall windows, a split layout with the
-stream info beside the chat, and a smart mode for pinned messages. One-time
-purchase, no subscription, seven-day free trial. Everything else is free and
+stream info beside the chat, a smart mode for pinned messages, and settings
+export and import. One-time purchase, no subscription, seven-day free trial. Everything else is free and
 stays free.
 
 ## Install
 
-Coming to the Chrome Web Store and Firefox Add-ons. Links will be added here
-on release.
+- **Firefox**: [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/tallscreen-chat-under-video/)
+- **Chrome**: Chrome Web Store, link coming here.
 
 ## Something broken? An idea?
 
