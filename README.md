@@ -53,4 +53,4 @@ Full policy: [PRIVACY.md](PRIVACY.md)
 
 ## Author
 
-Made by RomsKidd. Contact: romskidd@gmail.com
+Made by RomsKidd. Contact: tallscreen@romskidd.cc
