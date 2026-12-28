@@ -1,7 +1,9 @@
-# Tallscreen
+# Tallscreen: Twitch, YouTube and Kick chat under the video
 
-**Chat under the video, for tall and vertical screens.** Works on Twitch,
-YouTube and Kick.
+A browser extension for **vertical monitors** and narrow windows, on Chrome and
+Firefox. It moves the live chat below the video.
+
+![Twitch on a vertical monitor, without and with Tallscreen](https://tallscreen.romskidd.cc/assets/guide-twitch.webp)
 
 On a vertical monitor or in a narrow window, the chat column steals half the
 width and the video ends up tiny. Tallscreen gives the video the full width
@@ -9,6 +11,12 @@ and moves the chat below it, so both are actually readable.
 
 Try it in your browser, without installing anything:
 [tallscreen.romskidd.cc](https://tallscreen.romskidd.cc)
+
+Guides, with a way to do it without installing anything:
+
+- [Twitch chat below the video](https://tallscreen.romskidd.cc/twitch-chat-below-video)
+- [YouTube live chat below the video](https://tallscreen.romskidd.cc/youtube-live-chat-below-video)
+- [Watching streams on a vertical monitor](https://tallscreen.romskidd.cc/watch-streams-vertical-monitor)
 
 ## What it does
 
